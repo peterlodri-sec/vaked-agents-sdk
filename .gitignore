@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.zig-cache/
+zig-out/
+*.tsbuildinfo
+vaked-docs/vaked-docs
+*.sig
+.env
